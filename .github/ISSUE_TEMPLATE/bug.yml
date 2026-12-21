@@ -1,0 +1,67 @@
+name: Bug report
+description: Something does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. **This page is public:** please remove client names, emails, API keys and private file paths from text and screenshots.
+  - type: input
+    id: assistant-version
+    attributes:
+      label: Assistant version
+      description: "In the panel: Settings → Status → Extension"
+      placeholder: "0.16.26"
+    validations:
+      required: true
+  - type: input
+    id: ae-version
+    attributes:
+      label: After Effects version
+      placeholder: "2026 (26.3)"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Which AI tab were you using?
+      options:
+        - Claude
+        - ChatGPT
+        - OpenCode
+        - It happens in all of them
+        - Not related to the AI
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a project
+        2. Type "..."
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshot or error text
+      description: Drag an image here, or paste the error message.

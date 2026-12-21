@@ -1,0 +1,16 @@
+name: Question
+description: Something about installing or using Assistant is not clear
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: This page is public. Please leave out private details.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Assistant and After Effects versions
+      placeholder: "0.16.26, After Effects 2026"
