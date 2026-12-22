@@ -16,8 +16,7 @@ It runs on the AI model you already have: your Claude or ChatGPT plan, or any mo
 2. Install it with a ZXP installer, for example [ZXP Installer by aescripts](https://aescripts.com/learn/zxp-installer/).
 3. Restart After Effects and open **Window → Extensions → Assistant**.
 4. Pick a tab (OpenCode, Claude or ChatGPT) and type what you want.
-
-**Update:** install the new `.zxp` the same way. Your chats and skills are kept.
+   
 ---
 
 
