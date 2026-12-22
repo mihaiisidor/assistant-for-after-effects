@@ -1,15 +1,25 @@
 <p align="center"><img src="images/assistant-logo.webp" width="96" alt="Assistant logo"></p>
 
-# Assistant for After Effects
+# Assistant | Extension for After Effects
 
 **A free AI assistant that works inside After Effects.** Tell it what you want in plain words. It reads your project, builds the animation, writes the expressions and checks its own work by looking at rendered frames.
 
-**100% free.** No account with us, no subscription, no credits, no limit on computers.
-It runs on the AI you already have: your Claude or ChatGPT plan, or any model you connect in OpenCode.
+**100% free.** No account, no subscription, no credits, no limits.
+It runs on the AI model you already have: your Claude or ChatGPT plan, or any model you connect in OpenCode.
 
 [**⬇ Download the latest version**](../../releases/latest)
 
 ---
+## Install
+
+1. Download **`Assistant-x.y.z.zxp`** from [Releases](../../releases/latest).
+2. Install it with a ZXP installer, for example [ZXP Installer by aescripts](https://aescripts.com/learn/zxp-installer/).
+3. Restart After Effects and open **Window → Extensions → Assistant**.
+4. Pick a tab (OpenCode, Claude or ChatGPT) and type what you want.
+
+**Update:** install the new `.zxp` the same way. Your chats and skills are kept.
+---
+
 
 ## Screenshots
 
@@ -93,14 +103,6 @@ Three chats side by side, `#` `/` `@` shortcuts for comps, skills and files, cha
   - **ChatGPT:** [Codex CLI](https://github.com/openai/codex), with a ChatGPT plan
   - **OpenCode:** the [OpenCode](https://opencode.ai) app, with any model provider
 
-## Install
-
-1. Download **`Assistant-x.y.z.zxp`** from [Releases](../../releases/latest).
-2. Install it with a ZXP installer, for example [ZXP Installer by aescripts](https://aescripts.com/learn/zxp-installer/).
-3. Restart After Effects and open **Window → Extensions → Assistant**.
-4. Pick a tab (OpenCode, Claude or ChatGPT) and type what you want.
-
-**Update:** install the new `.zxp` the same way. Your chats and skills are kept.
 
 ## Examples
 
