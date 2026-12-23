@@ -141,7 +141,8 @@ To remove everything: uninstall the extension, then delete the `.assistant` fold
 
 ## Tips and troubleshooting
 
-- **A tab says the AI is not installed:** install and sign in to that AI, then reload the panel.
+- **Claude or ChatGPT says it is not installed:** click **Install automatically**, wait for it to finish, then sign in. Nothing else is needed. If it fails, the panel shows the reason.
+- **OpenCode says it is not running:** install the [OpenCode](https://opencode.ai) app, open it, then click **Check again**.
 - **After Effects is slow or stuck:** press **Stop**. Ask for big changes in smaller steps, and save, or ask for a checkpoint, before large changes.
 - **The AI can't reach After Effects:** close and reopen the panel from Window → Extensions → Assistant.
 
